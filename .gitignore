@@ -34,3 +34,7 @@ pnpm-debug.log*
 *.log
 *.out
 *.synctex.gz
+
+# Nix flake build outputs
+result
+.direnv/
